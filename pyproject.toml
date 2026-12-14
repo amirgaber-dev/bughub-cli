@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bughub-cli"
+dynamic = ["version"]
+description = "bugs: the bug hub from the terminal, for developers and AI agents (Codex, Claude Code, Cursor...)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+
+[project.scripts]
+bugs = "bughub_cli:main"
+
+[tool.setuptools]
+packages = ["bughub_cli"]
+
+[tool.setuptools.dynamic]
+version = { attr = "bughub_cli.VERSION" }

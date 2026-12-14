@@ -1,0 +1,87 @@
+{
+ "id": 42,
+ "project": "demo",
+ "app": "android",
+ "platform": "android",
+ "app_build": null,
+ "part": "android",
+ "suggested_part": null,
+ "part_confirmed": true,
+ "needs_decision": false,
+ "requested_by_part": null,
+ "request": null,
+ "reporter": {
+  "name": "أمل",
+  "phone": null,
+  "account": null
+ },
+ "title": "الزر لا يستجيب في صفحة الدفع",
+ "steps": "افتح السلة ثم اضغط «ادفع»",
+ "expected": "تفتح صفحة الدفع",
+ "actual": "لا شيء يحدث",
+ "type": "bug",
+ "correct_platform": null,
+ "correct_text": null,
+ "happened_ago": null,
+ "frequency": null,
+ "duplicate_of": null,
+ "duplicates": [],
+ "priority": "urgent",
+ "source": "button",
+ "status": "open",
+ "occurred_at": "2026-12-14T08:33:42+00:00",
+ "created_at": "2026-12-14T08:33:42+00:00",
+ "fixed_part": null,
+ "fixed_commit": null,
+ "fixed_build": null,
+ "enrichment_status": "skipped",
+ "enrichment": null,
+ "context": {
+  "platform": "android",
+  "build_info": {
+   "build": "88",
+   "commit": "a1b2c3d",
+   "version": "2.4.0"
+  },
+  "screen_tree": {
+   "root": {
+    "type": "Scaffold"
+   },
+   "route": "/home"
+  }
+ },
+ "areas": [],
+ "exceptions": [],
+ "occurrences": null,
+ "ai_readiness": {
+  "ready": true,
+  "missing": []
+ },
+ "replay": [],
+ "timeline": [
+  {
+   "at": "2026-12-14T08:33:42+00:00",
+   "kind": "report",
+   "title": "أُرسل البلاغ",
+   "id": 1
+  }
+ ],
+ "duplicate_group": [],
+ "ai_triage": null,
+ "retest": {
+  "result": null,
+  "at": null,
+  "failures": 0
+ },
+ "fix_history": [],
+ "files": [
+  {
+   "id": 7,
+   "name": "شاشة.png",
+   "kind": "image",
+   "ext": "png",
+   "url": "/files/7?sig=x"
+  }
+ ],
+ "messages": []
+}
